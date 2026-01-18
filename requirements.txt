@@ -1,0 +1,53 @@
+# Telegram
+python-telegram-bot==20.6
+python-telegram-bot[job-queue]==20.6
+
+# AI и обработка естественного языка
+openai>=1.0.0
+langchain==0.1.0
+sentence-transformers==2.2.2
+nltk==3.8.1
+
+# Обработка аудио
+SpeechRecognition==3.10.0
+pydub==0.25.1
+pyaudio==0.2.13
+
+# Файлы и FTP
+paramiko==3.4.0
+aiofiles==23.2.1
+
+# Очереди и кэширование
+redis==5.0.1
+celery==5.3.4
+cachetools==5.3.2
+
+# Веб-интерфейс
+flask==3.0.0
+flask-cors==4.0.0
+flask-socketio==5.3.6
+
+# Календари
+google-api-python-client==2.108.0
+google-auth-oauthlib==1.1.0
+icalendar==5.0.10
+
+# Работа с графиками
+networkx==3.2.1
+matplotlib==3.8.2
+
+# Утилиты
+python-dotenv==1.0.0
+APScheduler==3.10.4
+sqlalchemy==2.0.25
+alembic==1.13.1
+pytz==2024.1
+pymupdf==1.23.8
+
+# Асинхронность
+asyncio==3.4.3
+aiohttp==3.9.1
+
+# Прочее
+python-multipart==0.0.6
+tzlocal==5.2
